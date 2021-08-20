@@ -39,6 +39,10 @@ Dependencias:
 ## 4 - Instalar MySQL
 Se recomienda lectura externa
 
+## 5 - Instalación del Nomenclator
+- `git clone https://github.com/datauy/nomenclatorUDELAR.git`
+- `bundle install`
+
 ## 5 Creación de Base de datos
 - Editar archivo de configuración de la base de datos con usuario con permisos de creación de bases de datos (de otra manera crear base de datos e ingresar el nombre, obviar paso 1 con este procedimiento)
 1- `rails db:create`
