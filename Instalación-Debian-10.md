@@ -43,20 +43,21 @@ Se recomienda lectura externa
 - `git clone https://github.com/datauy/nomenclatorUDELAR.git`
 - `bundle install`
 
-## 5 Creación de Base de datos
+## 6 Creación de Base de datos
 - Editar archivo de configuración de la base de datos con usuario con permisos de creación de bases de datos (de otra manera crear base de datos e ingresar el nombre, obviar paso 1 con este procedimiento)
 1- `rails db:create`
 2- `rails db:migrate`
 3- `rails importer:all`
 
-## Instalación de Apache
+## 7 - Instalación de Apache
 - `sudo apt-get install -y apt-transport-https ca-certificates`
 - `sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 561F9B9CAC40B2F7`
 - `sudo sh -c 'echo deb https://oss-binaries.phusionpassenger.com/apt/passenger `lsb_release -cs` main > /etc/apt/sources.list.d/passenger.list'`
 - `Instalar Passenger: `sudo apt-get install -y apache2 libapache2-mod-passenger`
 - `sudo a2enmod passenger`
 - `sudo systemctl restart apache2`
-###Crear VHost (ej: vim /etc/apache2/sites-available/example.com.conf)
+
+### Crear VHost (ej: vim /etc/apache2/sites-available/example.com.conf)
 - `vim /etc/apache2/sites-available/example.conf.com`
 <VirtualHost *:80>
     ServerName example.com
@@ -77,3 +78,7 @@ Se recomienda lectura externa
 	  # Require all granted
     
     </Directory>
+
+## 8 - Puesta en marcha
+- `rails assets:precompile`
+
