@@ -1,7 +1,7 @@
 # Instalación
 Dependencias: 
 - `sudo apt-get install -y dirmngr gnupg`
-- `sudo apt-get install -y apt-transport-https ca-certificates curl gnupg2 dirmngr git-core zlib1g-dev build-essential libssl-dev libreadline-dev libyaml-dev libxml2-dev libxslt1-dev libcurl4-openssl-dev software-properties-common libffi-dev`
+- `sudo apt-get install -y apt-transport-https ca-certificates curl gnupg2 dirmngr git-core zlib1g-dev build-essential libssl-dev libreadline-dev libyaml-dev libxml2-dev libxslt1-dev libcurl4-openssl-dev software-properties-common libffi-dev libmariadb-dev`
 - Quizás pida libsqlite3-dev sqlite3 por ser parte del stack de desarrollo, pero a priori no es necesario
 
 ## 1 - Instalar RVM y Ruby (Ruby Version Manager)
@@ -20,7 +20,7 @@ Dependencias:
 	- `rvm --default use ruby-2.6`
 	- `ruby --version`
 
-## 2 - Instalar NodeJS y Yarn (revisar dependencias del proyecto, intentar seguir si esto)
+## 2 - Instalar NodeJS y Yarn
 	- Instalar dependencias: `sudo apt install gcc g++ make`
 	- Agregar repositorio de NodeJS: `curl -sL https://deb.nodesource.com/setup_14.x | bash -`
 	- Añadir key de Yarn: `curl -sL https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -`
@@ -42,6 +42,7 @@ Se recomienda lectura externa
 ## 5 - Instalación del Nomenclator
 - `git clone https://github.com/datauy/nomenclatorUDELAR.git`
 - `bundle install`
+- `yarn install`
 
 ## 6 Creación de Base de datos
 - Editar archivo de configuración de la base de datos con usuario con permisos de creación de bases de datos (de otra manera crear base de datos e ingresar el nombre, obviar paso 1 con este procedimiento)
