@@ -5,10 +5,10 @@ Dependencias:
 - Quizás pida libsqlite3-dev sqlite3 por ser parte del stack de desarrollo, pero a priori no es necesario
 
 ## 1 - Instalar RVM y Ruby (Ruby Version Manager)
-- `sudo apt install gnupg2`
-- Importar GPGP key para el paquete RVM:
-	- `gpg --keyserver hkp://pool.sks-keyservers.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3 7D2BAF1CF37B13E2.69D6956105BD0E739499BDB`
-- Descarga y ejecución del instalador RVM:
+- Con sudo: 
+	- `sudo apt install gnupg2`
+	- Importar GPGP key para el paquete RVM: `gpg --keyserver hkp://pool.sks-keyservers.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3 7D2BAF1CF37B13E2.69D6956105BD0E739499BDB`
+- Descarga y ejecución del instalador RVM con usuario de aplicaciones:
 	- `curl -sSL https://get.rvm.io | bash -s stable --ruby`
 - Cargamos RVM, testeamos y actualizamos:
 	- `source /usr/local/rvm/scripts/rvm`
